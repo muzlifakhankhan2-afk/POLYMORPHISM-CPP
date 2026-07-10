@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+int main(){
+	
+string passowrd;
+cout<<"enter password:";
+cin>>password;
+try{
+	if (password.length()<8){
+		throw"password must be ar least 8 characers long";
+		
+	}
+	cout<<"password accepted successfully";
+} 	
+	catch(const char* pp ){
+		cout<<pp<<endl;
+	}
+	
+	return 0;
+	
+	
+	
+	
+	
+	
+	
+	
+	
+}
