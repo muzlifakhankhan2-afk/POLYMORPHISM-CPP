@@ -1,47 +1,36 @@
-# POLYMORPHISM - LAB MANUAL C++
+# POLYMORPHISM - C++ LAB MANUAL
+ DESCRIPTION
+Polymorphism is one of the core concepts of Object Oriented Programming in C++.  
+The word "Polymorphism" means "many forms". It allows the same function name or operator to behave differently based on the object that calls it.  
+This makes code more flexible, reusable, and easier to maintain.
 
-## DESCRIPTION:
-Polymorphism ka matlab hai "ek hi cheez ka kai shaklon mein hona".
-C++ mein hum ek hi function ka naam rakh kar alag alag tareeqon se use kar sakte hain.
-Ye OOP ka bohot important concept hai aur code ko flexible banata hai.
+KEY FEATURES
+- **Code Reusability**: Write one interface and use it in multiple ways
+- **Flexibility**: Same function name can perform different tasks
+- **Function Overloading**: Multiple functions with the same name but different parameters
+- **Operator Overloading**: Redefine operators to work with user-defined classes
+- **Virtual Functions**: Enable runtime decision of which function to call
+- **Method Overriding**: Child class redefines the parent class function
+- **Dynamic Binding**: Function call is resolved at runtime
 
-## FEATURES OF POLYMORPHISM:
-- **Code Reusability**: Ek hi function ko alag tareeqon se use karna
-- **Flexibility**: Ek hi interface, multiple implementations
-- **Function Overloading**: Same naam, alag parameters
-- **Virtual Functions**: Runtime par function decide hota hai
-- **Method Overriding**: Derived class base class ke function ko change karti hai
+ TYPES OF POLYMORPHISM
 
-## TYPES OF POLYMORPHISM:
-1. **Compile Time Polymorphism**
-   - Function Overloading
-   - Operator Overloading
+### 1. Compile Time Polymorphism / Static Binding
+Decided at compile time.
+- **Function Overloading**
+- **Operator Overloading**
 
-2. **Run Time Polymorphism**
-   - Virtual Functions
-   - Method Overriding using `virtual` and `override`
+## 2. Run Time Polymorphism / Dynamic Binding  
+Decided at runtime.
+- **Virtual Functions**
+- **Method Overriding**
 
-## TECHNOLOGIES USED:
+ TECHNOLOGIES USED
 - C++
 - Object Oriented Programming
-- `virtual` keyword
 - Inheritance
+- `virtual` keyword
+- `override` keyword
 
-## LAB TASKS / EXAMPLES:
 
-### 1. Function Overloading
-```cpp
-#include<iostream>
-using namespace std;
-
-class Calculator {
-public:
-    int add(int a, int b) { return a + b; }
-    double add(double a, double b) { return a + b; }
-};
-
-int main() {
-    Calculator c;
-    cout << c.add(5, 10);
-    cout << c.add(5.5, 10.5);
-}
+  
